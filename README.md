@@ -1,234 +1,244 @@
-# Coffee-today
-# Tree Green Coffee - Website Dat Do Uong Va Quan Ly Quan Ca Phe
+# Tree Green Coffee - Website Đặt Đồ Uống Và Quản Lý Quán Cà Phê
 
-Tree Green Coffee la website ban ca phe, tra, do uong va mon trang mieng duoc xay dung bang PHP va MySQL. San pham tap trung vao trai nghiem dat hang truc tuyen cho khach hang va he thong quan tri don gian cho chu quan/nhan vien quan ly san pham, don hang, doanh thu va nguoi dung.
+Tree Green Coffee là website bán cà phê, trà, đồ uống và món tráng miệng được xây dựng bằng PHP và MySQL. Sản phẩm tập trung vào trải nghiệm đặt hàng trực tuyến cho khách hàng, đồng thời cung cấp hệ thống quản trị giúp chủ quán hoặc nhân viên quản lý sản phẩm, đơn hàng, doanh thu và người dùng.
 
-Website phu hop voi mo hinh quan ca phe vua va nho, do an mon hoc, demo he thong thuong mai dien tu co gio hang, thanh toan, ma giam gia va phan quyen nguoi dung.
+Website phù hợp với mô hình quán cà phê vừa và nhỏ, đồ án môn học, hoặc demo hệ thống thương mại điện tử có giỏ hàng, thanh toán, mã giảm giá và phân quyền người dùng.
 
-## Muc Luc
+## Mục Lục
 
-- [Tong Quan San Pham](#tong-quan-san-pham)
-- [Doi Tuong Su Dung](#doi-tuong-su-dung)
-- [Tinh Nang Chinh](#tinh-nang-chinh)
-- [Cong Nghe Su Dung](#cong-nghe-su-dung)
-- [Cau Truc Thu Muc](#cau-truc-thu-muc)
-- [Yeu Cau He Thong](#yeu-cau-he-thong)
-- [Huong Dan Cai Dat](#huong-dan-cai-dat)
-- [Cau Hinh Database](#cau-hinh-database)
-- [Huong Dan Su Dung](#huong-dan-su-dung)
-- [Phan Quyen Nguoi Dung](#phan-quyen-nguoi-dung)
-- [Quy Trinh Dat Hang](#quy-trinh-dat-hang)
-- [Ghi Chu Bao Mat](#ghi-chu-bao-mat)
-- [Huong Phat Trien](#huong-phat-trien)
-- [Tac Gia](#tac-gia)
+- [Tổng Quan Sản Phẩm](#tổng-quan-sản-phẩm)
+- [Đối Tượng Sử Dụng](#đối-tượng-sử-dụng)
+- [Tính Năng Chính](#tính-năng-chính)
+- [Hệ Thống Quản Trị](#hệ-thống-quản-trị)
+- [Công Nghệ Sử Dụng](#công-nghệ-sử-dụng)
+- [Cấu Trúc Thư Mục](#cấu-trúc-thư-mục)
+- [Yêu Cầu Hệ Thống](#yêu-cầu-hệ-thống)
+- [Hướng Dẫn Cài Đặt](#hướng-dẫn-cài-đặt)
+- [Cấu Hình Database](#cấu-hình-database)
+- [Tài Khoản Demo](#tài-khoản-demo)
+- [Hướng Dẫn Sử Dụng](#hướng-dẫn-sử-dụng)
+- [Phân Quyền Người Dùng](#phân-quyền-người-dùng)
+- [Quy Trình Đặt Hàng](#quy-trình-đặt-hàng)
+- [Ghi Chú Bảo Mật](#ghi-chú-bảo-mật)
+- [Hướng Phát Triển](#hướng-phát-triển)
+- [Tác Giả](#tác-giả)
 
-## Tong Quan San Pham
+## Tổng Quan Sản Phẩm
 
-Tree Green Coffee mo phong mot website dat hang cho quan ca phe voi giao dien hien dai, mau sac am ap, tap trung vao hinh anh san pham va thao tac mua hang nhanh. Khach hang co the xem menu, loc san pham theo danh muc, them vao gio hang, ap dung ma giam gia, dien thong tin giao hang va chon phuong thuc thanh toan.
+Tree Green Coffee mô phỏng một website đặt hàng cho quán cà phê với giao diện hiện đại, màu sắc ấm áp, tập trung vào hình ảnh sản phẩm và thao tác mua hàng nhanh. Khách hàng có thể xem menu, lọc sản phẩm theo danh mục, thêm vào giỏ hàng, áp dụng mã giảm giá, điền thông tin giao hàng và chọn phương thức thanh toán.
 
-Ben canh do, he thong co khu vuc quan tri rieng de admin va nhan vien theo doi tinh hinh kinh doanh, xu ly don hang, quan ly san pham va xem doanh thu.
+Bên cạnh đó, hệ thống có khu vực quản trị riêng để admin và nhân viên theo dõi tình hình kinh doanh, xử lý đơn hàng, quản lý sản phẩm và xem doanh thu.
 
-## Doi Tuong Su Dung
+## Đối Tượng Sử Dụng
 
-### Khach Hang
+### Khách Hàng
 
-- Xem thong tin thuong hieu Tree Green Coffee.
-- Duyet menu do uong va mon trang mieng.
-- Them san pham vao gio hang.
-- Cap nhat so luong san pham trong gio hang.
-- Ap dung ma giam gia khi thanh toan.
-- Dat hang voi thong tin giao hang.
-- Thanh toan bang COD hoac chuyen khoan qua QR.
-- Xem lich su don hang sau khi dang nhap.
-- Quan ly thong tin ca nhan.
+- Xem thông tin thương hiệu Tree Green Coffee.
+- Duyệt menu đồ uống và món tráng miệng.
+- Thêm sản phẩm vào giỏ hàng.
+- Cập nhật số lượng sản phẩm trong giỏ hàng.
+- Áp dụng mã giảm giá khi thanh toán.
+- Đặt hàng với thông tin giao hàng.
+- Thanh toán bằng COD hoặc chuyển khoản qua QR.
+- Xem lịch sử đơn hàng sau khi đăng nhập.
+- Quản lý thông tin cá nhân.
 
-### Nhan Vien
+### Nhân Viên
 
-- Dang nhap vao he thong quan tri.
-- Xem danh sach don hang.
-- Cap nhat trang thai don hang.
-- Theo doi thong tin khach hang va gia tri don hang.
+- Đăng nhập vào hệ thống quản trị.
+- Xem danh sách đơn hàng.
+- Cập nhật trạng thái đơn hàng.
+- Theo dõi thông tin khách hàng và giá trị đơn hàng.
 
-### Quan Tri Vien
+### Quản Trị Viên
 
-- Quan ly toan bo he thong.
-- Them, sua, xoa san pham.
-- Quan ly don hang.
-- Quan ly nguoi dung/nhan su.
-- Xem thong ke tong quan.
-- Theo doi doanh thu don hang da hoan thanh.
+- Quản lý toàn bộ hệ thống.
+- Thêm, sửa, xóa sản phẩm.
+- Quản lý đơn hàng.
+- Quản lý người dùng/nhân sự.
+- Xem thống kê tổng quan.
+- Theo dõi doanh thu từ các đơn hàng đã hoàn thành.
 
-## Tinh Nang Chinh
+## Tính Năng Chính
 
-### 1. Trang Chu Gioi Thieu Thuong Hieu
+### 1. Trang Chủ Giới Thiệu Thương Hiệu
 
-Trang chu gioi thieu Tree Green Coffee voi phong cach thiet ke hien dai, noi bat cau chuyen thuong hieu, chat luong hat ca phe, khong gian xanh va cac san pham ban chay.
+Trang chủ giới thiệu Tree Green Coffee với phong cách thiết kế hiện đại, nổi bật câu chuyện thương hiệu, chất lượng hạt cà phê, không gian xanh và các sản phẩm bán chạy.
 
-Noi dung noi bat:
+Nội dung nổi bật:
 
-- Hero section gioi thieu thuong hieu.
-- Loi dan ve gia tri san pham.
-- Cac diem manh nhu nguon goc huu co, rang xay tuoi moi.
-- Danh sach san pham noi bat.
-- Loi keu goi dang ky thanh vien.
+- Hero section giới thiệu thương hiệu.
+- Lời dẫn về giá trị sản phẩm.
+- Các điểm mạnh như nguồn gốc hữu cơ, rang xay tươi mới.
+- Danh sách sản phẩm nổi bật.
+- Lời kêu gọi đăng ký thành viên.
 
-### 2. Menu San Pham
+### 2. Menu Sản Phẩm
 
-Trang menu hien thi danh sach san pham tu database. Khach hang co the:
+Trang menu hiển thị danh sách sản phẩm từ database. Khách hàng có thể:
 
-- Xem tat ca san pham.
-- Loc san pham theo danh muc.
-- Xem ten, mo ta, hinh anh va gia ban.
-- Them san pham vao gio hang bang nut mua nhanh.
+- Xem tất cả sản phẩm.
+- Lọc sản phẩm theo danh mục.
+- Xem tên, mô tả, hình ảnh và giá bán.
+- Thêm sản phẩm vào giỏ hàng bằng nút mua nhanh.
 
-San pham duoc hien thi theo dang luoi, toi uu cho viec quan sat va lua chon nhanh.
+Sản phẩm được hiển thị theo dạng lưới, tối ưu cho việc quan sát và lựa chọn nhanh.
 
-### 3. Gio Hang
+### 3. Giỏ Hàng
 
-Gio hang luu san pham trong session cua PHP. Khach hang co the:
+Giỏ hàng lưu sản phẩm trong session của PHP. Khách hàng có thể:
 
-- Xem danh sach san pham da chon.
-- Xem so luong, don gia va tong tien.
-- Dieu chinh so luong san pham.
-- Xoa san pham khoi gio hang.
-- Chuyen sang buoc thanh toan.
+- Xem danh sách sản phẩm đã chọn.
+- Xem số lượng, đơn giá và tổng tiền.
+- Điều chỉnh số lượng sản phẩm.
+- Xóa sản phẩm khỏi giỏ hàng.
+- Chuyển sang bước thanh toán.
 
-### 4. Thanh Toan
+### 4. Thanh Toán
 
-Trang thanh toan gom cac thong tin can thiet de tao don hang:
+Trang thanh toán gồm các thông tin cần thiết để tạo đơn hàng:
 
-- Ho va ten nguoi nhan.
-- So dien thoai.
-- Dia chi giao hang.
-- Ghi chu them cho don hang.
-- Phuong thuc thanh toan.
-- Ma giam gia.
-- Tong tien truoc va sau giam gia.
+- Họ và tên người nhận.
+- Số điện thoại.
+- Địa chỉ giao hàng.
+- Ghi chú thêm cho đơn hàng.
+- Phương thức thanh toán.
+- Mã giảm giá.
+- Tổng tiền trước và sau giảm giá.
 
-He thong ho tro hai phuong thuc thanh toan:
+Hệ thống hỗ trợ hai phương thức thanh toán:
 
-- COD: thanh toan bang tien mat khi nhan hang.
-- Banking: chuyen khoan ngan hang bang QR Code.
+- COD: thanh toán bằng tiền mặt khi nhận hàng.
+- Banking: chuyển khoản ngân hàng bằng QR Code.
 
-### 5. Ma Giam Gia
+### 5. Mã Giảm Giá
 
-Website co chuc nang ap dung coupon khi thanh toan:
+Website có chức năng áp dụng coupon khi thanh toán:
 
-- Kiem tra ma co ton tai hay khong.
-- Kiem tra trang thai con hieu luc.
-- Kiem tra ngay het han.
-- Gioi han moi khach hang/so dien thoai chi su dung ma mot lan.
-- Luu lich su su dung ma giam gia.
+- Kiểm tra mã có tồn tại hay không.
+- Kiểm tra trạng thái còn hiệu lực.
+- Kiểm tra ngày hết hạn.
+- Giới hạn mỗi khách hàng hoặc số điện thoại chỉ sử dụng mã một lần.
+- Lưu lịch sử sử dụng mã giảm giá.
 
-### 6. Lich Su Don Hang
+### 6. Lịch Sử Đơn Hàng
 
-Nguoi dung da dang nhap co the xem lai cac don hang da dat. Chuc nang nay giup khach hang theo doi qua trinh mua hang va kiem tra thong tin don cu.
+Người dùng đã đăng nhập có thể xem lại các đơn hàng đã đặt. Chức năng này giúp khách hàng theo dõi quá trình mua hàng và kiểm tra thông tin đơn cũ.
 
-### 7. Tai Khoan Nguoi Dung
+### 7. Tài Khoản Người Dùng
 
-He thong ho tro dang ky va dang nhap:
+Hệ thống hỗ trợ đăng ký và đăng nhập:
 
-- Dang ky bang ho ten, email, so dien thoai va mat khau.
-- Mat khau duoc ma hoa bang `password_hash`.
-- Dang nhap kiem tra mat khau bang `password_verify`.
-- Luu thong tin dang nhap bang PHP session.
-- Hien thi menu tai khoan theo trang thai dang nhap.
+- Đăng ký bằng họ tên, email, số điện thoại và mật khẩu.
+- Mật khẩu được mã hóa bằng `password_hash`.
+- Đăng nhập kiểm tra mật khẩu bằng `password_verify`.
+- Lưu thông tin đăng nhập bằng PHP session.
+- Hiển thị menu tài khoản theo trạng thái đăng nhập.
 
-### 8. Che Do Sang/Toi
+### 8. Chế Độ Sáng/Tối
 
-Giao dien co nut chuyen doi dark mode. Trang web luu lua chon giao dien bang `localStorage`, giup nguoi dung giu lai che do da chon trong cac lan truy cap sau.
+Giao diện có nút chuyển đổi dark mode. Trang web lưu lựa chọn giao diện bằng `localStorage`, giúp người dùng giữ lại chế độ đã chọn trong các lần truy cập sau.
 
-### 9. Da Ngon Ngu
+### 9. Đa Ngôn Ngữ
 
-Website co co che ngon ngu thong qua `languages.php`. Nguoi dung co the chon:
+Website có cơ chế ngôn ngữ thông qua `languages.php`. Người dùng có thể chọn:
 
-- Tieng Viet.
+- Tiếng Việt.
 - English.
 
-Lua chon ngon ngu duoc luu trong session.
+Lựa chọn ngôn ngữ được lưu trong session.
 
-### 10. Chatbot Giao Dien
+### 10. Chatbot Giao Diện
 
-Du an co file `includes/chatbot.php` de tich hop chatbot vao giao dien nguoi dung. Day la diem mo rong tot de ho tro tu van mon, giai dap cau hoi hoac huong dan dat hang.
+Dự án có file `includes/chatbot.php` để tích hợp chatbot vào giao diện người dùng. Đây là điểm mở rộng tốt để hỗ trợ tư vấn món, giải đáp câu hỏi hoặc hướng dẫn đặt hàng.
 
-## He Thong Quan Tri
+## Hệ Thống Quản Trị
 
-Khu vuc quan tri nam trong thu muc `admin/`, danh cho admin va nhan vien.
+Khu vực quản trị nằm trong thư mục `admin/`, dành cho admin và nhân viên.
 
 ### Dashboard
 
-Trang tong quan hien thi cac chi so chinh:
+Trang tổng quan hiển thị các chỉ số chính:
 
-- Tong so san pham.
-- So don hang moi dang cho xu ly.
-- Tong doanh thu tu cac don hang da hoan thanh.
-- Danh sach san pham moi cap nhat.
+- Tổng số sản phẩm.
+- Số đơn hàng mới đang chờ xử lý.
+- Tổng doanh thu từ các đơn hàng đã hoàn thành.
+- Danh sách sản phẩm mới cập nhật.
 
-### Quan Ly San Pham
+### Quản Lý Sản Phẩm
 
-Admin co the:
+Admin có thể:
 
-- Xem danh sach san pham.
-- Them san pham moi.
-- Sua thong tin san pham.
-- Xoa san pham.
-- Quan ly hinh anh, ten mon va gia ban.
+- Xem danh sách sản phẩm.
+- Thêm sản phẩm mới.
+- Sửa thông tin sản phẩm.
+- Xóa sản phẩm.
+- Quản lý hình ảnh, tên món và giá bán.
 
-### Quan Ly Don Hang
+### Quản Lý Đơn Hàng
 
-Admin va nhan vien co the:
+Admin và nhân viên có thể:
 
-- Xem danh sach don hang.
-- Xem thong tin khach hang.
-- Xem tong tien don hang.
-- Cap nhat trang thai don hang.
-- Xem chi tiet don hang.
+- Xem danh sách đơn hàng.
+- Xem thông tin khách hàng.
+- Xem tổng tiền đơn hàng.
+- Cập nhật trạng thái đơn hàng.
+- Xem chi tiết đơn hàng.
 
-Cac trang thai don hang gom:
+Các trạng thái đơn hàng gồm:
 
-- Cho xu ly.
-- Dang giao.
-- Hoan thanh.
-- Da huy.
+- Chờ xử lý.
+- Đang giao.
+- Hoàn thành.
+- Đã hủy.
 
-### Quan Ly Doanh Thu
+### Quản Lý Doanh Thu
 
-He thong co trang `manage_revenue.php` de theo doi doanh thu, ho tro admin danh gia tinh hinh kinh doanh dua tren cac don hang da hoan thanh.
+Hệ thống có trang `manage_revenue.php` để theo dõi doanh thu, hỗ trợ admin đánh giá tình hình kinh doanh dựa trên các đơn hàng đã hoàn thành.
 
-### Quan Ly Nhan Su/Nguoi Dung
+### Quản Lý Nhân Sự/Người Dùng
 
-Trang `manage_users.php` dung de quan ly danh sach tai khoan trong he thong, phuc vu viec phan quyen va theo doi nguoi dung.
+Trang `manage_users.php` dùng để quản lý danh sách tài khoản trong hệ thống, phục vụ việc phân quyền và theo dõi người dùng.
 
-## Cong Nghe Su Dung
+## Công Nghệ Sử Dụng
 
 ### Backend
 
-- PHP thuan.
-- PDO de ket noi va thao tac MySQL.
-- PHP Session de quan ly dang nhap va gio hang.
-- MySQL/MariaDB de luu tru du lieu.
+- PHP thuần.
+- PDO để kết nối và thao tác MySQL.
+- PHP Session để quản lý đăng nhập và giỏ hàng.
+- MySQL/MariaDB để lưu trữ dữ liệu.
 
 ### Frontend
 
 - HTML5.
 - Tailwind CSS CDN.
-- JavaScript thuan.
+- JavaScript thuần.
 - Google Fonts.
 - Material Symbols Rounded.
 
 ### Database
 
-Du an su dung MySQL voi cac nhom bang chinh:
+Dự án sử dụng MySQL với các nhóm bảng chính:
 
-- `users`: luu thong tin tai khoan.
-- `products`: luu san pham.
-- `categories`: luu danh muc san pham.
-- `orders`: luu don hang.
-- `order_details`: luu chi tiet don hang.
-- `coupons`: luu ma giam gia.
-- `coupon_history`: luu lich su su dung ma giam gia.
+- `users`: lưu thông tin tài khoản.
+- `products`: lưu sản phẩm.
+- `categories`: lưu danh mục sản phẩm.
+- `orders`: lưu đơn hàng.
+- `order_details`: lưu chi tiết đơn hàng.
+- `order_items`: bảng chi tiết đơn hàng bổ sung cho trang xem chi tiết đơn.
+- `coupons`: lưu mã giảm giá.
+- `coupon_history`: lưu lịch sử sử dụng mã giảm giá.
 
-## Cau Truc Thu Muc
+File database mẫu của dự án là:
+
+```text
+coffee_db.sql
+```
+
+File này có sẵn cấu trúc bảng, dữ liệu sản phẩm mẫu, mã giảm giá mẫu, đơn hàng mẫu và tài khoản demo để chạy thử website ngay sau khi import.
+
+## Cấu Trúc Thư Mục
 
 ```text
 coffee_app/
@@ -275,69 +285,89 @@ coffee_app/
 |-- profile.php
 |-- register.php
 |-- view_cart.php
+|-- coffee_db.sql
 |-- README.md
 ```
 
-## Yeu Cau He Thong
+## Yêu Cầu Hệ Thống
 
-De chay du an tren may local, can co:
+Để chạy dự án trên máy local, cần có:
 
-- PHP 8.0 tro len.
-- MySQL hoac MariaDB.
-- Apache/Nginx hoac XAMPP, Laragon, WAMP.
-- Trinh duyet web hien dai.
-- Ket noi internet de tai Tailwind CSS CDN, Google Fonts va Material Symbols.
+- PHP 8.0 trở lên.
+- MySQL hoặc MariaDB.
+- Apache/Nginx hoặc XAMPP, Laragon, WAMP.
+- Trình duyệt web hiện đại.
+- Kết nối internet để tải Tailwind CSS CDN, Google Fonts và Material Symbols.
 
-Khuyen nghi dung:
+Khuyến nghị dùng:
 
-- XAMPP neu hoc tap co ban.
-- Laragon neu muon cau hinh nhanh va gon.
+- XAMPP nếu học tập cơ bản.
+- Laragon nếu muốn cấu hình nhanh và gọn.
 
-## Huong Dan Cai Dat
+## Hướng Dẫn Cài Đặt
 
-### Buoc 1: Tai source code
+### Bước 1: Tải source code
 
-Clone du an tu GitHub:
+Clone dự án từ GitHub:
 
 ```bash
 git clone https://github.com/USERNAME/coffee_app.git
 ```
 
-Hoac tai file ZIP ve va giai nen.
+Hoặc tải file ZIP về và giải nén.
 
-### Buoc 2: Dua project vao thu muc web server
+### Bước 2: Đưa project vào thư mục web server
 
-Neu dung XAMPP:
+Nếu dùng XAMPP:
 
 ```text
 C:/xampp/htdocs/coffee_app
 ```
 
-Neu dung Laragon:
+Nếu dùng Laragon:
 
 ```text
 C:/laragon/www/coffee_app
 ```
 
-### Buoc 3: Tao database
+### Bước 3: Import database
 
-Mo phpMyAdmin hoac MySQL client va tao database:
+File database mẫu đã được cung cấp sẵn trong project:
+
+```text
+coffee_db.sql
+```
+
+Nếu dùng phpMyAdmin:
+
+1. Mở phpMyAdmin.
+2. Chọn tab **Import**.
+3. Chọn file `coffee_db.sql`.
+4. Bấm **Go** để import.
+
+File SQL này đã có lệnh tạo database:
 
 ```sql
 CREATE DATABASE coffee_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 ```
 
-Sau do import file database `.sql` neu du an co cung cap.
+Nếu muốn import bằng dòng lệnh MySQL:
 
-### Buoc 4: Cau hinh ket noi database
+```bash
+mysql -u root -p < coffee_db.sql
+```
 
-Mo file:
+Sau khi import thành công, database `coffee_db` sẽ có đầy đủ bảng và dữ liệu mẫu.
+
+### Bước 4: Cấu hình kết nối database
+
+Mở file:
 
 ```text
 config/db.php
 ```
 
-Kiem tra thong tin ket noi:
+Kiểm tra thông tin kết nối:
 
 ```php
 $host = "localhost";
@@ -346,148 +376,169 @@ $pass = "";
 $dbname = "coffee_db";
 ```
 
-Neu MySQL cua ban co mat khau, hay thay `$pass` bang mat khau tuong ung.
+Nếu MySQL của bạn có mật khẩu, hãy thay `$pass` bằng mật khẩu tương ứng.
 
-### Buoc 5: Chay website
+### Bước 5: Chạy website
 
-Truy cap tren trinh duyet:
+Truy cập trên trình duyệt:
 
 ```text
 http://localhost/coffee_app/
 ```
 
-## Cau Hinh Database
+## Cấu Hình Database
 
-File cau hinh database nam tai:
+File cấu hình database nằm tại:
 
 ```text
 config/db.php
 ```
 
-Du an dang su dung PDO:
+Dự án đang sử dụng PDO:
 
 ```php
 $conn = new PDO("mysql:host=$host;dbname=$dbname", $user, $pass);
 $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 ```
 
-Neu dua source len GitHub public, nen tao them file:
+Nếu đưa source lên GitHub public, nên tạo thêm file:
 
 ```text
 config/db.example.php
 ```
 
-Va tranh dua thong tin database that len repository public.
+Và tránh đưa thông tin database thật lên repository public.
 
-## Huong Dan Su Dung
+## Tài Khoản Demo
 
-### Khach Hang
+Sau khi import `coffee_db.sql`, có thể đăng nhập bằng các tài khoản mẫu sau:
 
-1. Truy cap trang chu.
-2. Vao trang Menu.
-3. Chon mon va them vao gio hang.
-4. Vao gio hang de kiem tra san pham.
-5. Chuyen sang thanh toan.
-6. Dien thong tin nhan hang.
-7. Ap dung ma giam gia neu co.
-8. Chon COD hoac chuyen khoan QR.
-9. Xac nhan dat hang.
-10. Theo doi lich su don hang neu da dang nhap.
+| Vai trò | Email | Mật khẩu |
+|---|---|---|
+| Admin | `admin@treegreen.com` | `password` |
+| Employee | `employee@treegreen.com` | `password` |
+| Customer | `customer@example.com` | `password` |
 
-### Admin/Nhan Vien
+Mã giảm giá mẫu có sẵn trong database:
 
-1. Dang nhap bang tai khoan co quyen admin hoac employee.
-2. Vao khu vuc quan tri.
-3. Theo doi dashboard.
-4. Cap nhat san pham va don hang.
-5. Xem doanh thu va quan ly nguoi dung.
+| Mã giảm giá | Giá trị giảm |
+|---|---:|
+| `WELCOME20` | 20.000đ |
+| `TREEGREEN50` | 50.000đ |
+| `FREESHIP` | 15.000đ |
 
-## Phan Quyen Nguoi Dung
+Các mã này được lưu trong bảng `coupons`. Lịch sử sử dụng mã được lưu trong bảng `coupon_history`.
 
-He thong co cac vai tro chinh:
+## Hướng Dẫn Sử Dụng
 
-| Vai tro | Quyen han |
+### Khách Hàng
+
+1. Truy cập trang chủ.
+2. Vào trang Menu.
+3. Chọn món và thêm vào giỏ hàng.
+4. Vào giỏ hàng để kiểm tra sản phẩm.
+5. Chuyển sang thanh toán.
+6. Điền thông tin nhận hàng.
+7. Áp dụng mã giảm giá nếu có.
+8. Chọn COD hoặc chuyển khoản QR.
+9. Xác nhận đặt hàng.
+10. Theo dõi lịch sử đơn hàng nếu đã đăng nhập.
+
+### Admin/Nhân Viên
+
+1. Đăng nhập bằng tài khoản có quyền admin hoặc employee.
+2. Vào khu vực quản trị.
+3. Theo dõi dashboard.
+4. Cập nhật sản phẩm và đơn hàng.
+5. Xem doanh thu và quản lý người dùng.
+
+## Phân Quyền Người Dùng
+
+Hệ thống có các vai trò chính:
+
+| Vai trò | Quyền hạn |
 |---|---|
-| Khach hang | Xem san pham, dat hang, xem lich su don hang |
-| Employee | Quan ly va cap nhat don hang |
-| Admin | Quan ly san pham, don hang, doanh thu, nguoi dung va dashboard |
+| Khách hàng | Xem sản phẩm, đặt hàng, xem lịch sử đơn hàng |
+| Employee | Quản lý và cập nhật đơn hàng |
+| Admin | Quản lý sản phẩm, đơn hàng, doanh thu, người dùng và dashboard |
 
-Mot so trang trong `admin/` yeu cau nguoi dung phai dang nhap va co role phu hop.
+Một số trang trong `admin/` yêu cầu người dùng phải đăng nhập và có role phù hợp.
 
-## Quy Trinh Dat Hang
+## Quy Trình Đặt Hàng
 
 ```text
 Xem menu
--> Them san pham vao gio hang
--> Kiem tra gio hang
--> Thanh toan
--> Ap dung ma giam gia
--> Tao don hang
--> Luu chi tiet don hang
--> Cong diem tich luy neu da dang nhap
--> Chuyen den trang thanh cong hoac QR thanh toan
+-> Thêm sản phẩm vào giỏ hàng
+-> Kiểm tra giỏ hàng
+-> Thanh toán
+-> Áp dụng mã giảm giá
+-> Tạo đơn hàng
+-> Lưu chi tiết đơn hàng
+-> Cộng điểm tích lũy nếu đã đăng nhập
+-> Chuyển đến trang thành công hoặc QR thanh toán
 ```
 
-Khi tao don hang thanh cong, he thong se:
+Khi tạo đơn hàng thành công, hệ thống sẽ:
 
-- Luu thong tin don vao bang `orders`.
-- Luu tung san pham vao bang `order_details`.
-- Tru gia tri ma giam gia neu co.
-- Luu lich su dung coupon.
-- Cong diem cho nguoi dung dua tren tong tien.
-- Xoa gio hang sau khi dat hang.
+- Lưu thông tin đơn vào bảng `orders`.
+- Lưu từng sản phẩm vào bảng `order_details`.
+- Trừ giá trị mã giảm giá nếu có.
+- Lưu lịch sử dùng coupon.
+- Cộng điểm cho người dùng dựa trên tổng tiền.
+- Xóa giỏ hàng sau khi đặt hàng.
 
-## Ghi Chu Bao Mat
+## Ghi Chú Bảo Mật
 
-Du an da co mot so diem bao mat co ban:
+Dự án đã có một số điểm bảo mật cơ bản:
 
-- Mat khau duoc bam bang `password_hash`.
-- Dang nhap kiem tra bang `password_verify`.
-- Mot so truy van su dung prepared statement.
-- Trang admin co kiem tra session va role.
+- Mật khẩu được băm bằng `password_hash`.
+- Đăng nhập kiểm tra bằng `password_verify`.
+- Một số truy vấn sử dụng prepared statement.
+- Trang admin có kiểm tra session và role.
 
-Can luu y khi dua len moi truong that:
+Cần lưu ý khi đưa lên môi trường thật:
 
-- Khong public thong tin database that.
-- Nen doi QR thanh toan neu la tai khoan ca nhan.
-- Nen them CSRF token cho cac form quan tri.
-- Nen validate du lieu dau vao chat che hon.
-- Nen thong nhat tat ca truy van SQL sang prepared statement.
-- Nen cau hinh HTTPS khi deploy.
-- Nen gioi han quyen truy cap file cau hinh.
+- Không public thông tin database thật.
+- Nên đổi QR thanh toán nếu là tài khoản cá nhân.
+- Nên thêm CSRF token cho các form quản trị.
+- Nên validate dữ liệu đầu vào chặt chẽ hơn.
+- Nên thống nhất tất cả truy vấn SQL sang prepared statement.
+- Nên cấu hình HTTPS khi deploy.
+- Nên giới hạn quyền truy cập file cấu hình.
 
-## Du Lieu Va Hinh Anh
+## Dữ Liệu Và Hình Ảnh
 
-Thu muc `images/` chua hinh anh san pham, banner va QR thanh toan. Cac anh san pham giup website hien thi truc quan hon.
+Thư mục `images/` chứa hình ảnh sản phẩm, banner và QR thanh toán. Các ảnh sản phẩm giúp website hiển thị trực quan hơn.
 
-Neu public repository, can kiem tra:
+Nếu public repository, cần kiểm tra:
 
-- Anh co ban quyen su dung hay khong.
-- `qrcode.jpg` co phai QR thanh toan that hay khong.
-- Anh co dung dung luong hop ly cho GitHub hay khong.
+- Ảnh có bản quyền sử dụng hay không.
+- `qrcode.jpg` có phải QR thanh toán thật hay không.
+- Ảnh có đúng dung lượng hợp lý cho GitHub hay không.
 
-## De Xuat File Nen Dua Len GitHub
+## Đề Xuất File Nên Đưa Lên GitHub
 
-Nen dua:
+Nên đưa:
 
-- Toan bo file `.php` cua du an.
-- Thu muc `admin/`.
-- Thu muc `includes/`.
-- Thu muc `images/` neu anh duoc phep public.
-- Thu muc `config/` nhung nen can nhac tach file cau hinh that.
+- Toàn bộ file `.php` của dự án.
+- Thư mục `admin/`.
+- Thư mục `includes/`.
+- Thư mục `images/` nếu ảnh được phép public.
+- Thư mục `config/` nhưng nên cân nhắc tách file cấu hình thật.
 - File `README.md`.
-- File database export, vi du `database.sql`.
+- File database export `coffee_db.sql`.
 - File `.gitignore`.
 
-Khong nen dua:
+Không nên đưa:
 
-- File `.env` neu co.
-- Mat khau database that.
+- File `.env` nếu có.
+- Mật khẩu database thật.
 - File log.
-- File backup tam.
-- QR thanh toan ca nhan neu khong muon public.
+- File backup tạm.
+- QR thanh toán cá nhân nếu không muốn public.
+- Dữ liệu khách hàng thật, số điện thoại thật hoặc địa chỉ thật.
 
-## Goi Y .gitignore
+## Gợi Ý .gitignore
 
 ```gitignore
 .env
@@ -501,45 +552,43 @@ node_modules/
 config/db.local.php
 ```
 
-## Huong Phat Trien
+## Hướng Phát Triển
 
-Trong tuong lai, du an co the phat trien them:
+Trong tương lai, dự án có thể phát triển thêm:
 
-- Tim kiem san pham theo ten.
-- Bo loc theo gia va danh muc.
-- Trang chi tiet san pham.
-- Upload anh san pham trong admin.
-- Quan ly ma giam gia trong admin.
-- Quan ly ton kho.
-- Gui email xac nhan don hang.
-- Tich hop thanh toan online thuc te.
-- API rieng cho mobile app.
-- Dashboard bieu do doanh thu theo ngay/thang.
-- Responsive mobile menu hoan chinh hon.
-- Nang cap bao mat voi CSRF token va middleware phan quyen.
+- Tìm kiếm sản phẩm theo tên.
+- Bộ lọc theo giá và danh mục.
+- Trang chi tiết sản phẩm.
+- Upload ảnh sản phẩm trong admin.
+- Quản lý mã giảm giá trong admin.
+- Quản lý tồn kho.
+- Gửi email xác nhận đơn hàng.
+- Tích hợp thanh toán online thực tế.
+- API riêng cho mobile app.
+- Dashboard biểu đồ doanh thu theo ngày/tháng.
+- Responsive mobile menu hoàn chỉnh hơn.
+- Nâng cấp bảo mật với CSRF token và middleware phân quyền.
 
-## Trang Thai Du An
+## Trạng Thái Dự Án
 
-Du an dang o muc hoan thien cho demo/bao cao:
+Dự án đang ở mức hoàn thiện cho demo/bao cáo:
 
-- Co giao dien nguoi dung.
-- Co gio hang va thanh toan.
-- Co dang nhap/dang ky.
-- Co quan tri san pham va don hang.
-- Co thong ke co ban.
+- Có giao diện người dùng.
+- Có giỏ hàng và thanh toán.
+- Có đăng nhập/đăng ký.
+- Có quản trị sản phẩm và đơn hàng.
+- Có thống kê cơ bản.
+- Đã có file database mẫu `coffee_db.sql` để import và chạy thử ngay sau khi clone repository.
 
-Can bo sung file database export de nguoi khac co the cai dat va chay day du ngay sau khi clone repository.
+## Tác Giả
 
-## Tac Gia
+Dự án Tree Green Coffee được phát triển phục vụ mục đích học tập, demo website bán hàng và quản lý quán cà phê.
 
-Du an Tree Green Coffee duoc phat trien phuc vu muc dich hoc tap, demo website ban hang va quan ly quan ca phe.
+Nếu sử dụng dự án này cho báo cáo, có thể bổ sung thêm:
 
-Neu su dung du an nay cho bao cao, co the bo sung them:
-
-- Ho va ten sinh vien.
-- Ma so sinh vien.
-- Lop.
-- Mon hoc.
-- Giang vien huong dan.
-- Truong/khoa.
-
+- Họ và tên sinh viên.
+- Mã số sinh viên.
+- Lớp.
+- Môn học.
+- Giảng viên hướng dẫn.
+- Trường/khoa.
